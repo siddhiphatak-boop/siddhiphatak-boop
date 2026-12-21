@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hi, I'm Siddhi Phatak 👋
 
-<!--
-**siddhiphatak-boop/siddhiphatak-boop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 *B.E. Information Technology Graduate* | 💻 *Java Backend Developer*
 
-Here are some ideas to get you started:
+I build backend services, REST APIs, and full-stack web applications using *Java* and *Spring Boot*.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🛠️ Tech Stack
+- *Languages:* Java, SQL, JavaScript, HTML/CSS
+- *Frameworks:* Spring Boot, Spring MVC, REST APIs
+- *Databases:* MySQL, MongoDB
+- *Tools:* Git, GitHub, Postman, Maven
+
+#### 📫 Connect With Me
+- *LinkedIn:* [https://linkedin.com](www.linkedin.com/in/siddhi-phatak-b2aa91335)
+-
